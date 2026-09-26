@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Salesforce Login Suite" verbose="1">
+    <test name="Salesforce login flows">
+        <classes>
+            <class name="com.ai.learning.tests.ValidLoginTest"/>
+            <class name="com.ai.learning.tests.InvalidLoginTest"/>
+        </classes>
+    </test>
+</suite>
