@@ -1,0 +1,226 @@
+{
+  "name": "P01_Jira Create",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "Please create a Jira ticket by using a tool attached,which is called as Jira. whatever user has mentioned into the chatm create a description and title line , add the jira and give it to userre a helpful assistant"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        -304,
+        -176
+      ],
+      "id": "d4fcbd10-d160-497b-9375-6e8fa2b5382d",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "list",
+          "value": "gpt-5-mini"
+        },
+        "builtInTools": {},
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.3,
+      "position": [
+        -400,
+        144
+      ],
+      "id": "c48237cd-fb3e-4f45-aac6-2df55e279351",
+      "name": "OpenAI Chat Model",
+      "credentials": {
+        "openAiApi": {
+          "id": null,
+          "name": "",
+          "__aiGatewayManaged": true
+        }
+      }
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -720,
+        -256
+      ],
+      "id": "7299dd1a-1016-43a6-bf47-ab54b78e1994",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "content": "Trriger\n",
+        "height": 384,
+        "width": 288
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -784,
+        -288
+      ],
+      "typeVersion": 1,
+      "id": "47c10d7e-cd04-4a87-a555-c9fb775ece7b",
+      "name": "Sticky Note1"
+    },
+    {
+      "parameters": {
+        "content": "Action\n",
+        "height": 384,
+        "width": 448
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -384,
+        -288
+      ],
+      "typeVersion": 1,
+      "id": "e71bd33e-5343-4e1d-80f5-bd0446e22a68",
+      "name": "Sticky Note2"
+    },
+    {
+      "parameters": {
+        "content": "Result\n",
+        "height": 384,
+        "width": 448
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        192,
+        -288
+      ],
+      "typeVersion": 1,
+      "id": "23ac9503-c1af-4a24-b098-f10217d29aca",
+      "name": "Sticky Note3"
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.4,
+      "position": [
+        -224,
+        192
+      ],
+      "id": "2a2b321e-2e80-48bf-92d6-d47dbfc8ec67",
+      "name": "Simple Memory"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.5,
+      "position": [
+        -736,
+        -48
+      ],
+      "id": "0a87f391-2d90-4af6-8295-531fb78ed217",
+      "name": "When chat message received",
+      "webhookId": "0427c5e3-846b-4c90-9ed0-92e0948ce273"
+    },
+    {
+      "parameters": {
+        "project": {
+          "__rl": true,
+          "value": "10000",
+          "mode": "list",
+          "cachedResultName": "AI_QA Testing"
+        },
+        "issueType": {
+          "__rl": true,
+          "value": "10007",
+          "mode": "list",
+          "cachedResultName": "Bug"
+        },
+        "summary": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Summary', ``, 'string') }}",
+        "additionalFields": {
+          "description": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Description', ``, 'string') }}"
+        }
+      },
+      "type": "n8n-nodes-base.jiraTool",
+      "typeVersion": 1,
+      "position": [
+        -32,
+        160
+      ],
+      "id": "667a562a-e364-450f-95c6-6cf1ed4c9d8e",
+      "name": "Create an issue in Jira Software",
+      "credentials": {
+        "jiraSoftwareCloudApi": {
+          "id": "CoDX9zAI7Nfuehga",
+          "name": "Jira SW Cloud account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "OpenAI Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        []
+      ]
+    },
+    "Simple Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create an issue in Jira Software": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "7dca6f75-611b-440b-87da-dd8e702e9faf",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "925c6490f052d7d0310134be5a760418b4edf66e6329e02041b66e47223ee12c"
+  },
+  "nodeGroups": [],
+  "id": "Mk7E4N97BBB2DMaV",
+  "tags": []
+}

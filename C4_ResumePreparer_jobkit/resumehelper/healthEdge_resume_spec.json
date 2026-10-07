@@ -1,0 +1,90 @@
+{
+  "name": "SHOBHITHA LAKSHMI",
+  "contact": "Bangalore, India | (+91) 9493362594 | lakshmishobitha@gmail.com | www.linkedin.com/in/shobhitha-lakshmi-150b20140",
+  "target": "QA LEAD | ==SOFTWARE DEVELOPMENT ENGINEER IN TEST (SDET)== | TEST AUTOMATION",
+  "summary": "==Quality engineering leader with 10+ years of experience delivering enterprise software quality across healthcare, e-commerce, and telecom. Leads automation strategy and end-to-end validation across UI, REST API, and database layers, with hands-on experience improving Selenium and API automation frameworks using Java and Python. Partners with engineering and DevOps teams in Agile delivery to strengthen regression coverage, CI/CD readiness, defect resolution, and release confidence.== Recent results include nearly **99%** continuous regression pass rate, API automation pass rates approaching **100%**, validation timelines reduced by **~50%**, and test execution time reduced by **60%+**.",
+  "expertise": [
+    "==UI, API, and database testing==",
+    "==Selenium WebDriver automation==",
+    "==REST API validation==",
+    "==Functional, smoke, integration, and regression testing==",
+    "==End-to-end test coverage==",
+    "==Automation framework enhancement==",
+    "==CI/CD and Azure DevOps==",
+    "==Agile/Scrum delivery==",
+    "Defect lifecycle and release readiness",
+    "SQL data validation",
+    "Healthcare interoperability and ONC certification",
+    "Cross-functional team leadership"
+  ],
+  "skills": [
+    ["Programming & APIs", "Python, Java, SQL, REST APIs, FastAPI, Flask"],
+    ["Test Automation", "Selenium WebDriver, TestNG, Cucumber, Robot Framework, Appium, Perfecto, Tosca"],
+    ["Testing", "UI, API, functional, regression, integration, sanity, end-to-end, manual, black-box, and white-box testing"],
+    ["Healthcare", "HL7/FHIR, CDA/CCDA, USCDI, NIST, ONC Health IT Certification"],
+    ["Data & Delivery", "SQL Server, Oracle, Azure DevOps, Git, Agile"],
+    ["AI/GenAI", "Azure OpenAI, Google Vertex AI, Claude, Codex, AI testing, prompt validation"]
+  ],
+  "experience": [
+    {
+      "title": "Lead QA",
+      "company": "Athenahealth / GE Healthcare",
+      "location": "Bangalore, India",
+      "dates": "Apr 2019 - Present",
+      "bullets": [
+        "==Lead quality engineering for healthcare interoperability products across Agile delivery, coordinating test planning, UI/API validation, database verification, defect resolution, and release readiness with engineering, DevOps, and stakeholders.==",
+        "Manage ONC Health IT certification testing across CDA/CCDA, PAS, HL7/FHIR, USCDI, and applicable regulatory criteria.",
+        "Reduced validation timelines by **~50%** by partnering with DevOps on pipeline-driven VM deployment of current builds, eliminating repeated three-hour environment upgrades for minor fixes and functionality checks.",
+        "Raised continuous regression pass rate to nearly **99%** by developing a Claude-assisted agent that translates requirements into automation test cases and places generated code in the project framework.",
+        "Improved API automation pass rates from **95% to nearly 100%** by refining the framework with Claude and Codex, removing duplicate code, accelerating execution, reducing failures, and shortening completion cycles.",
+        "Cut test execution time by **60%+** through automation improvements; received Stellar and ACE Awards and Top Performer recognition for delivery excellence.",
+        "Reduced manual effort by **50%** through automation-focused process improvements, earning stakeholder recognition; established centralized tester status reporting to reduce update-collection effort for leads."
+      ]
+    },
+    {
+      "title": "Test Automation Senior Analyst",
+      "company": "Accenture",
+      "location": "India",
+      "dates": "Apr 2015 - Mar 2019",
+      "bullets": [
+        "==Engineered web and mobile automation using Selenium WebDriver, Java, Python, TestNG, Page Object Model, Page Factory, and data-driven frameworks; performed API, integration, sanity, and end-to-end testing.==",
+        "Applied Perfecto and Appium across Android and iOS applications, expanding functional coverage and supporting release readiness.",
+        "Saved **150+ validation hours annually** by automating functional and regression suites for web and mobile applications.",
+        "Earned Top 100 recognition across Accenture CMT for an innovation proof of concept and Star of the Week recognition for product-quality contributions."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Enterprise Generative AI Platform",
+      "technologies": "Python, FastAPI, Azure OpenAI, Google Vertex AI",
+      "bullets": [
+        "Validated LLM responses and prompt behavior across HR, Legal, Marketing, and Customer Support use cases, assessing response reliability.",
+        "Verified REST API integrations and AI workflows across enterprise applications."
+      ]
+    },
+    {
+      "name": "Healthcare HL7/FHIR & Interoperability",
+      "technologies": "Java, Selenium, REST API automation, Cucumber, SQL/Oracle; Claude, Codex, Azure DevOps, Eclipse, Visual Studio, Bruno",
+      "bullets": [
+        "Automated UI and REST API validation across EHR products, including CDA/CCDA and PAS workflows, healthcare transactions, and database integrity.",
+        "Validated product quality against ONC Health IT Certification 2022 and 2025 editions, including applicable criteria b(1), b(2), b(9), f(5), e(1), g(9), g(10), and HTI-1 Insights Condition."
+      ]
+    },
+    {
+      "name": "Mobile & Web Application Testing",
+      "technologies": "Android, iOS, Perfecto, Appium, Katalon Studio, Tosca",
+      "bullets": [
+        "Performed end-to-end connectivity and integration testing across mobile and web applications; built automated coverage and conducted manual, black-box, and white-box testing."
+      ]
+    }
+  ],
+  "education": [
+    "Bachelor of Technology (B.Tech), 2010 - 2014",
+    "ISTQB Foundation Level Certification",
+    "ISTQB Certified Tester - AI Testing (CT-AI), currently pursuing",
+    "Perfecto Automation L1 Certification",
+    "Tricentis Tosca Automation L1 Certification"
+  ],
+  "awards": "Stellar and ACE Awards; Top Performer; Accenture CMT Top 100; Star of the Week; stakeholder and client recognition for automation and quality improvements."
+}
