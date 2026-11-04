@@ -1,0 +1,508 @@
+{
+  "suites": [
+    {
+      "specs": [
+        {
+          "id": "TEST-01",
+          "title": "Verify user authentication flow scenario 1",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-02",
+          "title": "Verify user authentication flow scenario 2",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-03",
+          "title": "Verify user authentication flow scenario 3",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-04",
+          "title": "Verify user authentication flow scenario 4",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-05",
+          "title": "Verify user authentication flow scenario 5",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-06",
+          "title": "Verify user authentication flow scenario 6",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-07",
+          "title": "Verify user authentication flow scenario 7",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-08",
+          "title": "Verify user authentication flow scenario 8",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-09",
+          "title": "Verify user authentication flow scenario 9",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-0a",
+          "title": "Verify user authentication flow scenario 10",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-0b",
+          "title": "Verify user authentication flow scenario 11",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-0c",
+          "title": "Verify user authentication flow scenario 12",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-0d",
+          "title": "Verify user authentication flow scenario 13",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-0e",
+          "title": "Verify user authentication flow scenario 14",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-0f",
+          "title": "Verify user authentication flow scenario 15",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-10",
+          "title": "Verify user authentication flow scenario 16",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-11",
+          "title": "Verify user authentication flow scenario 17",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-12",
+          "title": "Verify user authentication flow scenario 18",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-13",
+          "title": "Verify user authentication flow scenario 19",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-14",
+          "title": "Verify user authentication flow scenario 20",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-15",
+          "title": "Verify user authentication flow scenario 21",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-16",
+          "title": "Verify user authentication flow scenario 22",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-17",
+          "title": "Verify user authentication flow scenario 23",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-18",
+          "title": "Verify user authentication flow scenario 24",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-19",
+          "title": "Verify user authentication flow scenario 25",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-1a",
+          "title": "Verify user authentication flow scenario 26",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-1b",
+          "title": "Verify user authentication flow scenario 27",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-1c",
+          "title": "Verify user authentication flow scenario 28",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-1d",
+          "title": "Verify user authentication flow scenario 29",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-1e",
+          "title": "Verify user authentication flow scenario 30",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-1f",
+          "title": "Verify user authentication flow scenario 31",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-20",
+          "title": "Verify user authentication flow scenario 32",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-21",
+          "title": "Verify user authentication flow scenario 33",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-22",
+          "title": "Verify user authentication flow scenario 34",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-23",
+          "title": "Verify user authentication flow scenario 35",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-24",
+          "title": "Verify user authentication flow scenario 36",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-25",
+          "title": "Verify user authentication flow scenario 37",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-26",
+          "title": "Verify user authentication flow scenario 38",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-27",
+          "title": "Verify user authentication flow scenario 39",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-28",
+          "title": "Verify user authentication flow scenario 40",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-29",
+          "title": "Verify user authentication flow scenario 41",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-2a",
+          "title": "Verify user authentication flow scenario 42",
+          "status": "unexpected"
+        },
+        {
+          "id": "TEST-2b",
+          "title": "Verify user authentication flow scenario 43",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-2c",
+          "title": "Verify user authentication flow scenario 44",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-2d",
+          "title": "Verify user authentication flow scenario 45",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-2e",
+          "title": "Verify user authentication flow scenario 46",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-2f",
+          "title": "Verify user authentication flow scenario 47",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-30",
+          "title": "Verify user authentication flow scenario 48",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-31",
+          "title": "Verify user authentication flow scenario 49",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-32",
+          "title": "Verify user authentication flow scenario 50",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-33",
+          "title": "Verify user authentication flow scenario 51",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-34",
+          "title": "Verify user authentication flow scenario 52",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-35",
+          "title": "Verify user authentication flow scenario 53",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-36",
+          "title": "Verify user authentication flow scenario 54",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-37",
+          "title": "Verify user authentication flow scenario 55",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-38",
+          "title": "Verify user authentication flow scenario 56",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-39",
+          "title": "Verify user authentication flow scenario 57",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-3a",
+          "title": "Verify user authentication flow scenario 58",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-3b",
+          "title": "Verify user authentication flow scenario 59",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-3c",
+          "title": "Verify user authentication flow scenario 60",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-3d",
+          "title": "Verify user authentication flow scenario 61",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-3e",
+          "title": "Verify user authentication flow scenario 62",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-3f",
+          "title": "Verify user authentication flow scenario 63",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-40",
+          "title": "Verify user authentication flow scenario 64",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-41",
+          "title": "Verify user authentication flow scenario 65",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-42",
+          "title": "Verify user authentication flow scenario 66",
+          "status": "unexpected"
+        },
+        {
+          "id": "TEST-43",
+          "title": "Verify user authentication flow scenario 67",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-44",
+          "title": "Verify user authentication flow scenario 68",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-45",
+          "title": "Verify user authentication flow scenario 69",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-46",
+          "title": "Verify user authentication flow scenario 70",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-47",
+          "title": "Verify user authentication flow scenario 71",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-48",
+          "title": "Verify user authentication flow scenario 72",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-49",
+          "title": "Verify user authentication flow scenario 73",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-4a",
+          "title": "Verify user authentication flow scenario 74",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-4b",
+          "title": "Verify user authentication flow scenario 75",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-4c",
+          "title": "Verify user authentication flow scenario 76",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-4d",
+          "title": "Verify user authentication flow scenario 77",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-4e",
+          "title": "Verify user authentication flow scenario 78",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-4f",
+          "title": "Verify user authentication flow scenario 79",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-50",
+          "title": "Verify user authentication flow scenario 80",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-51",
+          "title": "Verify user authentication flow scenario 81",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-52",
+          "title": "Verify user authentication flow scenario 82",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-53",
+          "title": "Verify user authentication flow scenario 83",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-54",
+          "title": "Verify user authentication flow scenario 84",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-55",
+          "title": "Verify user authentication flow scenario 85",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-56",
+          "title": "Verify user authentication flow scenario 86",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-57",
+          "title": "Verify user authentication flow scenario 87",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-58",
+          "title": "Verify user authentication flow scenario 88",
+          "status": "unexpected"
+        },
+        {
+          "id": "TEST-59",
+          "title": "Verify user authentication flow scenario 89",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-5a",
+          "title": "Verify user authentication flow scenario 90",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-5b",
+          "title": "Verify user authentication flow scenario 91",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-5c",
+          "title": "Verify user authentication flow scenario 92",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-5d",
+          "title": "Verify user authentication flow scenario 93",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-5e",
+          "title": "Verify user authentication flow scenario 94",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-5f",
+          "title": "Verify user authentication flow scenario 95",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-60",
+          "title": "Verify user authentication flow scenario 96",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-61",
+          "title": "Verify user authentication flow scenario 97",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-62",
+          "title": "Verify user authentication flow scenario 98",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-63",
+          "title": "Verify user authentication flow scenario 99",
+          "status": "expected"
+        },
+        {
+          "id": "TEST-64",
+          "title": "Verify user authentication flow scenario 100",
+          "status": "expected"
+        }
+      ]
+    }
+  ]
+}
