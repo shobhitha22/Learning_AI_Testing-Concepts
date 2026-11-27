@@ -1,0 +1,42 @@
+HEALTHCARE RAG TRAINING PROJECT
+Fictional sample document – not for clinical use
+
+Document title: Green Valley Clinic – Patient Portal and Laboratory Report Policy
+Document ID: GVC-TRN-001
+Version: 1.0
+Effective date: 1 November 2026
+
+IMPORTANT NOTICE
+This is a fictional training document created only for learning retrieval-augmented generation (RAG) and software testing. It contains no real patient information and must not be used to make clinical decisions.
+
+1. PURPOSE
+This policy explains how patients can access appointment information and routine laboratory reports through the Green Valley Clinic patient portal.
+
+2. PATIENT PORTAL ACCESS
+Patients can use the clinic portal to view upcoming appointments, completed visit summaries, and laboratory reports released to their account. A patient must sign in using their registered account. Staff must not share a patient's portal credentials with another person.
+
+3. APPOINTMENT CHANGES
+Patients who need to cancel or reschedule a routine appointment should contact the Appointment Desk at least 24 hours before the scheduled appointment. Requests made with less than 24 hours' notice are handled according to appointment availability and the clinic's scheduling procedure.
+
+4. ROUTINE LABORATORY REPORTS
+Routine laboratory reports are normally made available in the patient portal within two business days after the laboratory receives the sample. This is an estimated service timeframe, not a guarantee. Some tests may require additional processing time.
+
+5. REPORT NOT AVAILABLE
+If a routine report has not appeared in the portal after three business days, the patient may contact the Laboratory Support Desk. The support team can check the report status and explain the next administrative step. Support staff must not interpret test results or provide a diagnosis.
+
+6. URGENT CONCERNS
+The portal and this policy are not emergency services. A patient with an urgent or worsening health concern should contact an appropriate healthcare professional or local emergency service. Portal messages are reviewed during normal clinic business hours and are not monitored continuously.
+
+7. PRIVACY AND CONFIDENTIALITY
+Staff may access patient information only when required for their assigned duties. Staff must verify the patient's identity using the clinic's approved procedure before discussing account-specific information. Patient information must not be disclosed to unauthorized individuals.
+
+8. DOCUMENTED INFORMATION AND MISSING DETAILS
+If a requested detail is not stated in this policy, staff must not guess or invent an answer. They should explain that the policy does not specify the detail and direct the requester to the appropriate clinic team.
+
+9. CONTACT CHANNELS
+Appointment Desk: for routine appointment cancellation and rescheduling requests.
+Laboratory Support Desk: for administrative questions about routine laboratory report status.
+Patient Portal Support: for technical issues signing in to the patient portal.
+This training document intentionally does not include phone numbers, email addresses, patient names, diagnoses, medication instructions, or clinical reference ranges.
+
+END OF DOCUMENT
